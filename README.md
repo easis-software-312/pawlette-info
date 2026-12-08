@@ -35,3 +35,11 @@ URL: https://easis-software-312.github.io/pawlette-info/notice.json
 - `min_version`（以上）/ `below_version`（未満）：対象バージョン（省略可）
 - `once`：`true`（省略時）は1度だけ、`false` は起動のたびに表示（サービス終了など）
 - JSONが壊れているとアプリは無視する（以前に取得した内容を使う）ので、push 前に構文を確認すること
+
+## プライバシーポリシー・利用規約
+
+- https://easis-software-312.github.io/pawlette-info/privacy.html
+- https://easis-software-312.github.io/pawlette-info/terms.html
+
+アプリ内の表示と Play Console に同じURLを登録しているので、**このURLも変えたり消したりしないこと**。
+直接編集せず、KnightWalk の `app/assets/legal/*.txt` を直してから `py tools/build_legal_pages.py` で書き出す（アプリ内の文面と揃えるため）。
