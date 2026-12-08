@@ -40,6 +40,7 @@ URL: https://easis-software-312.github.io/pawlette-info/notice.json
 
 - https://easis-software-312.github.io/pawlette-info/privacy.html
 - https://easis-software-312.github.io/pawlette-info/terms.html
+- 英語版：privacy.en.html / terms.en.html（日本語以外の言語のアプリはこちらを開く。日本語版と互いにリンク）
 
 アプリ内の表示と Play Console に同じURLを登録しているので、**このURLも変えたり消したりしないこと**。
-直接編集せず、KnightWalk の `app/assets/legal/*.txt` を直してから `py tools/build_legal_pages.py` で書き出す（アプリ内の文面と揃えるため）。
+直接編集せず、KnightWalk の `app/assets/legal/*.txt`（英語版は `*.en.txt`）を直してから `py tools/build_legal_pages.py` で書き出す（アプリ内の文面と揃えるため）。
